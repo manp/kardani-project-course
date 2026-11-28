@@ -1,0 +1,16 @@
+# تنظیمات نمایش محتوای درس در ربات درستیار
+syllabus: README.md
+sections:
+  - title: راهنمای پروژه
+    path: projects
+  - title: تمرین‌ها
+    path: assignments
+  - title: ساختار مخزن
+    path: structure
+  - title: راهنماها
+    path: guides
+links:
+  - title: مخزن پروژهٔ کاردانی در GitHub
+    url: https://github.com/manp/kardani-project-course
+  - title: درس مهندسی نرم‌افزار
+    url: https://github.com/manp/software-engineering-course
